@@ -1,0 +1,23 @@
+/*
+Theme Name: Blocksample
+Theme URI: https://example.com/blocksample
+Author: DM WebSoft
+Author URI: https://www.dmwebsoft.com
+Description: A minimal full-site-editing (FSE) block theme used as a WP Dev Pod sample. It ships a small theme.json token set so the pod can prove it adapts generated blocks to a theme's design system.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.6
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: blocksample
+Tags: full-site-editing, block-patterns, custom-colors
+*/
+
+/*
+ * Block themes keep most styling in theme.json. This file carries the header
+ * (above) and a few base rules only.
+ */
+body {
+	margin: 0;
+}

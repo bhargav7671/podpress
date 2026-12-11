@@ -1,0 +1,12 @@
+/* Testimonials block styles, matched to the theme's design tokens. */
+.blocksample-testimonials {
+	display: grid;
+	gap: var(--wp--preset--spacing--20, 1rem);
+	padding: var(--wp--preset--spacing--20, 1.5rem);
+	border-inline-start: 4px solid var(--wp--preset--color--primary, #1a5aff);
+	font-family: var(--wp--preset--font-family--body, inherit);
+}
+
+.blocksample-testimonials__name {
+	font-weight: 600;
+}
