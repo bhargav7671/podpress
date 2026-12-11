@@ -1,4 +1,4 @@
-# WP Dev Pod runs on the Python standard library alone in mock mode.
+# PodPress runs on the Python standard library alone in mock mode.
 # Both dependencies below are OPTIONAL and guarded at import time:
 #
 #   anthropic  - only needed for live generation (set ANTHROPIC_API_KEY).

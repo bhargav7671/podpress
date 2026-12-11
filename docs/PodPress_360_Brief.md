@@ -1,4 +1,4 @@
-# WP Dev Pod - 360 Strategy Brief
+# PodPress - 360 Strategy Brief
 
 > Consolidated market + product + monetization brief for DM WebSoft's adaptive WordPress Dev Pod. Research compiled 11 Dec 2026. Treat specific prices as indicative; verify on vendor pages before quoting. No em dashes.
 

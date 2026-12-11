@@ -17,10 +17,10 @@ import os
 from pathlib import Path
 from typing import Dict, List
 
-from pod.detect import ThemeContext
-from pod.generate import BlockSpec
-from pod.llm import GenerationResult
-from pod.verify import VerifyResult
+from podpress.detect import ThemeContext
+from podpress.generate import BlockSpec
+from podpress.llm import GenerationResult
+from podpress.verify import VerifyResult
 
 # WP_DEV_POD_PLAIN forces plain text (used by the demo for clean, deterministic
 # captured logs). Interactive runs use rich when it is installed.

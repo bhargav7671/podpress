@@ -10,8 +10,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _helpers import run_module_tests  # noqa: E402
 
-from pod.detect import ThemeContext  # noqa: E402
-from pod.verify import run_checks, verify  # noqa: E402
+from podpress.detect import ThemeContext  # noqa: E402
+from podpress.verify import run_checks, verify  # noqa: E402
 
 CTX = ThemeContext(theme_path="/tmp/x", theme_name="Classicco",
                    theme_type="classic", text_domain="classicco", prefix="classicco_")

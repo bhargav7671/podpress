@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# WP Dev Pod end-to-end demo.
+# PodPress end-to-end demo.
 #
 # Runs the pod on BOTH sample themes with the same spec, in mock mode (no API
 # key, no network), auto-approving with --yes. It writes the generated block
@@ -25,7 +25,7 @@ OUT="demos/sample-output"
 unset ANTHROPIC_API_KEY || true
 export WP_DEV_POD_PLAIN=1
 
-echo "WP Dev Pod demo - mock engine, no API key required"
+echo "PodPress demo - mock engine, no API key required"
 echo "Spec: ${SPEC}"
 echo
 
@@ -42,11 +42,11 @@ run_theme () {
 	# under --out so the sample-output capture stays focused on real artifacts
 	# (no copy of the whole theme).
 	echo "=== ${label}: ${theme_path} ==="
-	"${PY}" -m pod generate "${SPEC}" \
+	"${PY}" -m podpress generate "${SPEC}" \
 		--theme "${theme_path}" \
 		--out "${work}/generated" \
 		--yes \
-		--audit "${work}/pod-audit.jsonl" \
+		--audit "${work}/podpress-audit.jsonl" \
 		| tee "${work}/run.txt"
 	echo
 }
@@ -59,4 +59,4 @@ echo "  - ${OUT}/block-theme/run.txt              (full 6-stage run log)"
 echo "  - ${OUT}/block-theme/generated/blocks     (generated Gutenberg block)"
 echo "  - ${OUT}/classic-theme/run.txt            (full 6-stage run log)"
 echo "  - ${OUT}/classic-theme/generated/blocks   (generated ACF block)"
-echo "  - pod-audit.jsonl in each                 (audit log)"
+echo "  - podpress-audit.jsonl in each                 (audit log)"

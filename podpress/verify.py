@@ -14,7 +14,7 @@ import re
 from dataclasses import dataclass, field
 from typing import Dict, List
 
-from pod.detect import ThemeContext
+from podpress.detect import ThemeContext
 
 # Functions whose return value is safe to echo directly.
 _SAFE_ECHO_PREFIXES = (

@@ -1,8 +1,8 @@
-# WP Dev Pod
+# PodPress
 
 **The WordPress dev agent that learns your codebase.**
 
-WP Dev Pod reads an existing WordPress theme, infers its conventions, and
+PodPress reads an existing WordPress theme, infers its conventions, and
 generates a custom Gutenberg or ACF block to a plain-English spec that matches
 that theme. It self-verifies the output against WordPress standards, shows a
 human-readable diff plus a plain-English explanation for approval, writes the
@@ -52,10 +52,10 @@ is used for prettier output if present, and `anthropic` only for live mode.
 
 ```bash
 # 1. Inspect what the pod detects about a theme
-python3 -m pod detect --theme examples/themes/block-theme-sample
+python3 -m podpress detect --theme examples/themes/block-theme-sample
 
 # 2. Generate a block to a plain-English spec, without writing anything
-python3 -m pod generate "a testimonials block with name, role, quote and avatar" \
+python3 -m podpress generate "a testimonials block with name, role, quote and avatar" \
     --theme examples/themes/block-theme-sample --dry-run
 
 # 3. Run the full demo on both sample themes (writes into demos/sample-output/)
@@ -189,9 +189,9 @@ Two mechanisms, both visible in the code:
 ## Commands
 
 ```
-python3 -m pod detect --theme <path>
+python3 -m podpress detect --theme <path>
 
-python3 -m pod generate "<spec text>" --theme <path> \
+python3 -m podpress generate "<spec text>" --theme <path> \
     [--spec-file <path>] [--yes] [--dry-run] [--out <dir>] \
     [--no-diff] [--audit <path>]
 ```

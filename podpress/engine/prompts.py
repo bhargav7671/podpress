@@ -2,7 +2,7 @@
 # IP-SAFETY NOTE (read this before extending the prompts below)
 #
 # This file contains SIMPLIFIED, reference prompts for demonstration. DM WebSoft's
-# production WP Dev Pod uses a proprietary prompt and evaluation layer
+# production PodPress uses a proprietary prompt and evaluation layer
 # (convention-inference, reliability tuning, and an internal eval harness) that is
 # not included in this public reference implementation.
 #
@@ -11,7 +11,7 @@
 # NOT the multi-step inference-and-eval chain the product ships. That chain is the
 # moat boundary. Keep this file honest: the public prompts really are simplified.
 # =============================================================================
-"""Reference prompts for the public WP Dev Pod engine.
+"""Reference prompts for the public PodPress engine.
 
 These prompts are consumed by pod/llm.py when a live Claude key is present. In
 mock mode they are never sent anywhere; the deterministic engine builds the same

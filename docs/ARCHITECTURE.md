@@ -1,6 +1,6 @@
 # Architecture
 
-WP Dev Pod is a single adaptive loop built from six small stages. Each stage
+PodPress is a single adaptive loop built from six small stages. Each stage
 hands a context object to the next. The loop is intentionally thin so new stages
 (an in-admin agent, a safe-deploy step) plug in at the ends without disturbing
 the middle.
