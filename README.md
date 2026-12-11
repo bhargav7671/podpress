@@ -16,6 +16,8 @@ with no API key (a deterministic mock engine) and uses live Claude when
 
 Built by **DMAI**, the AI studio at [DM WebSoft](https://www.dmwebsoft.com).
 
+**Want it managed, white-labeled, or customized?**  ✉️ [bhargav@dmwebsoft.com](mailto:bhargav@dmwebsoft.com)  ·  💬 WhatsApp [+91 97128 00450](https://wa.me/919712800450)
+
 ---
 
 ## The gap this fills
