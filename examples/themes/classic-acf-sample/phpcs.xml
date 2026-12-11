@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<ruleset name="Classicco">
+	<description>Coding standard for the Classicco theme (WordPress-Extra).</description>
+
+	<file>.</file>
+	<exclude-pattern>*/vendor/*</exclude-pattern>
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+
+	<rule ref="WordPress-Extra"/>
+	<rule ref="WordPress-Docs"/>
+
+	<config name="testVersion" value="7.4-"/>
+	<config name="text_domain" value="classicco"/>
+</ruleset>

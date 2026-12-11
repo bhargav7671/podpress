@@ -1,0 +1,20 @@
+/*
+Theme Name: Classicco
+Theme URI: https://example.com/classicco
+Author: DM WebSoft
+Author URI: https://www.dmwebsoft.com
+Description: A classic (non-FSE) WordPress theme that uses Advanced Custom Fields. It has NO theme.json, so WP Dev Pod must branch to an ACF block workflow and fall back to explicit CSS values. Used as a WP Dev Pod sample to prove adaptivity.
+Version: 2.3.0
+Requires at least: 6.0
+Tested up to: 6.6
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: classicco
+Tags: custom-menu, featured-images, advanced-custom-fields
+*/
+
+.site {
+	max-width: 72rem;
+	margin: 0 auto;
+}

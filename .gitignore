@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local config
+.env
+
+# Logs and runtime audit logs (the committed sample lives in demos/sample-output/)
+*.log
+/audit/
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/

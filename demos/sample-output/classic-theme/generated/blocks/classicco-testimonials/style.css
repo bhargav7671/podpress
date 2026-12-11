@@ -1,0 +1,12 @@
+/* Testimonials block styles. The Classicco theme has no theme.json, so explicit values are used (no preset tokens detected). */
+.classicco-testimonials {
+	display: grid;
+	gap: 1rem;
+	padding: 1.5rem;
+	border-inline-start: 4px solid #0b5d5d;
+	font-family: inherit;
+}
+
+.classicco-testimonials__name {
+	font-weight: 600;
+}

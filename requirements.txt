@@ -1,0 +1,9 @@
+# WP Dev Pod runs on the Python standard library alone in mock mode.
+# Both dependencies below are OPTIONAL and guarded at import time:
+#
+#   anthropic  - only needed for live generation (set ANTHROPIC_API_KEY).
+#   rich       - only used for prettier diffs and stage output; plain text otherwise.
+#
+# Install them for the full experience:
+anthropic>=0.39.0
+rich>=13.0.0
