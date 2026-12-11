@@ -1,7 +1,7 @@
 """Command-line interface and orchestration.
 
-    python -m pod detect   --theme <path>
-    python -m pod generate "<spec text>" --theme <path> [--spec-file <path>]
+    python -m podpress detect   --theme <path>
+    python -m podpress generate "<spec text>" --theme <path> [--spec-file <path>]
                            [--yes] [--dry-run] [--out <dir>] [--no-diff]
                            [--audit <path>]
 
@@ -15,19 +15,19 @@ import argparse
 from pathlib import Path
 from typing import List, Optional
 
-from pod import __version__
-from pod import audit as audit_stage
-from pod.approve import _out, _rule
-from pod.detect import detect
-from pod.framework import PipelineConfig, Pod
+from podpress import __version__
+from podpress import audit as audit_stage
+from podpress.approve import _out, _rule
+from podpress.detect import detect
+from podpress.framework import PipelineConfig, Pod
 
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="pod",
-        description="WP Dev Pod - the WordPress dev agent that learns your codebase.",
+        description="PodPress - the WordPress dev agent that learns your codebase.",
     )
-    parser.add_argument("--version", action="version", version=f"WP Dev Pod {__version__}")
+    parser.add_argument("--version", action="version", version=f"PodPress {__version__}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_detect = sub.add_parser("detect", help="Detect and print a theme's conventions.")

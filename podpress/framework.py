@@ -14,12 +14,12 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import List, Optional
 
-from pod import approve as approve_stage
-from pod import audit as audit_stage
-from pod import detect as detect_stage
-from pod import generate as generate_stage
-from pod import verify as verify_stage
-from pod.approve import _out, _rule
+from podpress import approve as approve_stage
+from podpress import audit as audit_stage
+from podpress import detect as detect_stage
+from podpress import generate as generate_stage
+from podpress import verify as verify_stage
+from podpress.approve import _out, _rule
 
 
 @dataclass

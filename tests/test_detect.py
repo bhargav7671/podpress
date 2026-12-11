@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _helpers import BLOCK_THEME, CLASSIC_THEME, run_module_tests  # noqa: E402
 
-from pod.detect import detect  # noqa: E402
+from podpress.detect import detect  # noqa: E402
 
 
 def test_block_theme_is_block_with_tokens():

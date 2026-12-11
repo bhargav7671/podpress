@@ -13,9 +13,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List
 
-from pod.verify import Check
+from podpress.verify import Check
 
-DEFAULT_AUDIT_PATH = Path("audit") / "pod-audit.jsonl"
+DEFAULT_AUDIT_PATH = Path("audit") / "podpress-audit.jsonl"
 
 
 def apply_files(files: Dict[str, str], out_dir: Path) -> List[dict]:

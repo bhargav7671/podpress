@@ -18,7 +18,7 @@ from typing import Optional
 class ThemeContext:
     """Everything the generator needs to match a theme.
 
-    Populated by `detect()`. Printed by `python -m pod detect`.
+    Populated by `detect()`. Printed by `python -m podpress detect`.
     """
 
     theme_path: str

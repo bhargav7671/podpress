@@ -16,8 +16,8 @@ import re
 from dataclasses import dataclass, field
 from typing import List
 
-from pod.detect import ThemeContext
-from pod.llm import GenerationResult, get_engine
+from podpress.detect import ThemeContext
+from podpress.llm import GenerationResult, get_engine
 
 
 @dataclass

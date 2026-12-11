@@ -11,10 +11,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _helpers import BLOCK_THEME, CLASSIC_THEME, run_module_tests  # noqa: E402
 
-from pod.detect import detect  # noqa: E402
-from pod.generate import generate, parse_spec  # noqa: E402
-from pod.llm import MockEngine  # noqa: E402
-from pod.verify import verify  # noqa: E402
+from podpress.detect import detect  # noqa: E402
+from podpress.generate import generate, parse_spec  # noqa: E402
+from podpress.llm import MockEngine  # noqa: E402
+from podpress.verify import verify  # noqa: E402
 
 SPEC = "a testimonials block with name, role, quote and avatar"
 
