@@ -1,5 +1,7 @@
 # PodPress
 
+> An AI Pod by **DMAI** - the AI studio at DM WebSoft. Part of our AI Pods lineup.
+
 **The WordPress dev agent that learns your codebase.**
 
 PodPress reads an existing WordPress theme, infers its conventions, and
@@ -12,7 +14,7 @@ This repository is a working public reference implementation. It runs end to end
 with no API key (a deterministic mock engine) and uses live Claude when
 `ANTHROPIC_API_KEY` is set.
 
-Built by [DM WebSoft](https://www.dmwebsoft.com).
+Built by **DMAI**, the AI studio at [DM WebSoft](https://www.dmwebsoft.com).
 
 ---
 
