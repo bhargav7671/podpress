@@ -54,12 +54,28 @@ def _slugify(value: str) -> str:
 
 
 def _infer_field_type(name: str) -> str:
+    """Infer a field type from the field's name.
+
+    Matches on individual words, so multi-word names such as "profile photo",
+    "company website" or "short bio" are classified as image / url / textarea
+    rather than silently falling back to a plain text field. The most specific
+    signal wins: image, then url, then long text, else a short text field.
+    """
     lower = name.lower()
+    # Fast path: the whole name is itself a keyword (preserves prior behaviour).
     if lower in _IMAGE_WORDS:
         return "image"
     if lower in _URL_WORDS:
         return "url"
     if lower in _LONG_TEXT_WORDS:
+        return "textarea"
+    # General case: match any word inside a multi-word name, most specific first.
+    words = set(re.findall(r"[a-z0-9]+", lower))
+    if words & _IMAGE_WORDS:
+        return "image"
+    if words & _URL_WORDS:
+        return "url"
+    if words & _LONG_TEXT_WORDS:
         return "textarea"
     return "text"
 

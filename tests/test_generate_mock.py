@@ -29,6 +29,34 @@ def test_spec_parsing():
     assert types["quote"] == "textarea", types
 
 
+def test_multiword_field_type_inference():
+    # Real specs use multi-word field names; each must still be classified by
+    # its meaningful word, not fall back to a plain text field.
+    spec = parse_spec(
+        "a team profile block with full name, profile photo, short bio and company website"
+    )
+    types = {f.name: f.type for f in spec.fields}
+    assert types["profile_photo"] == "image", types
+    assert types["short_bio"] == "textarea", types
+    assert types["company_website"] == "url", types
+    assert types["full_name"] == "text", types
+
+
+def test_multiword_spec_generates_and_verifies():
+    ctx = detect(str(BLOCK_THEME))
+    result = generate(
+        "a team profile block with full name, profile photo and company website",
+        ctx,
+        engine=MockEngine(),
+    )
+    render = next(v for p, v in result.files.items() if p.endswith("render.php"))
+    # The image word drives an <img> tag; the url word drives an escaped <a>.
+    assert "<img" in render, render
+    assert "esc_url( $company_website )" in render, render
+    verified = verify(result.files, ctx)
+    assert verified.passed, [c.line() for c in verified.failed_checks]
+
+
 def test_block_theme_generation():
     ctx = detect(str(BLOCK_THEME))
     result = generate(SPEC, ctx, engine=MockEngine())
